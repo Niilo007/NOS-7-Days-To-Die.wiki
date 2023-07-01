@@ -1,12 +1,14 @@
 # POIs
 ### Helion Energy Corp Nuclear Power Plant
 * T5
+* Spawns on a custom city tile (Maximum of 1 per settlement, Minimum 0)
 
 ![](https://github.com/Niilo007/NOS-7-Days-To-Die/blob/main/Github/Nuclear%20Plant.png)
 
 
 ### Cementite Materials Blast Furnace
 * T5
+* Spawns on large industrial POI markers
 
 ![](https://github.com/Niilo007/NOS-7-Days-To-Die/blob/main/Github/Furnace%20Preview.png)
 
