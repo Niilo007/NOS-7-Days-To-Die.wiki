@@ -15,6 +15,11 @@
 ![](https://github.com/Niilo007/NOS-7-Days-To-Die/blob/main/Github/Furnace%20Preview.png)
 
 
+## Tiles
+Currently included tiles are:
+* Nuclear power plant tile
+* 2 Industrial corner tiles with 1 large and multiple small POI markers
+
 ## Wilderness
 ### Crater
 * Decorative wilderness POI
