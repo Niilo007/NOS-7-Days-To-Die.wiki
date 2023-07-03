@@ -18,7 +18,8 @@
 ## Tiles
 Currently included tiles are:
 * Nuclear power plant tile
-* 2 Industrial corner tiles with 1 large and multiple small POI markers
+* 2 Industrial corner tiles with 1 large and multiple small POI markers   
+* Downtown corner tile
 
 ## Wilderness
 ### Crater
